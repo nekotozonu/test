@@ -1,0 +1,68 @@
+{
+  "gallery_title": "test",
+  "gallery_description": "VRChat Dynamic Gallery",
+  "last_updated": "2026-04-26 10:09:15",
+  "images": [
+    {
+      "file_hash": "03e33ee6",
+      "date": "2026-04-26",
+      "title": "news paper6",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "006a7e56",
+      "date": "2026-04-26",
+      "title": "news paper5",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "d426ca0a",
+      "date": "2026-04-26",
+      "title": "news paper4",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "152dd06a",
+      "date": "2026-04-26",
+      "title": "news paper3",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "15817dbe",
+      "date": "2026-04-26",
+      "title": "news paper2",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    },
+    {
+      "file_hash": "893542d0",
+      "date": "2026-04-26",
+      "title": "news paper1",
+      "description": "",
+      "category": "Group Photo",
+      "tags": [],
+      "photographer": ""
+    }
+  ],
+  "categories": [
+    "Uncategorized",
+    "Main Event",
+    "Selfie",
+    "Landscape",
+    "Group Photo"
+  ]
+}
